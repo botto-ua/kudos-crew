@@ -1,0 +1,20 @@
+{
+    "package_name": "Kudos Crew",
+    "id": "com.uaudio.kudos-crew",
+    "name": "Kudos Crew",
+    "title": "Kudos Crew",
+    "version": "0.3.0",
+    "manufacturer": "Universal Audio",
+    "description": "A hype person for your session. Pick an illustrated character (punk rocker, metal hesher, country singer, indie rocker, beatmaker, jazz cat, pop star or conductor) and click them for kudos in their own voice.",
+    "min_luna_version": "3.1.1",
+    "engines": [
+        "luna"
+    ],
+    "html": "index.html",
+    "target": "browser",
+    "icon": "icon.png",
+    "categories": [
+        "Workflow"
+    ],
+    "screenshot": "screenshot.png"
+}
